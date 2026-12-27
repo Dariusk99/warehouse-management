@@ -4,6 +4,10 @@
 *.iml
 *.ipr
 
+# ENV
+.env
+.env.*
+!.env.example
 
 target/
 .mvn/wrapper/maven-wrapper.jar
